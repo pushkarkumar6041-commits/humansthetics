@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-neon-blue: #00e5ff;
+  --color-neon-purple: #bd00ff;
+  --color-neon-cyan: #06b6d4;
+  --color-matte-dark: #0a0a0a;
+  --color-graphite: #1a1a1a;
+  --color-titanium: #2a2a2a;
+}
+
+@layer utilities {
+  .neon-glow-blue {
+    text-shadow: 0 0 10px rgba(0, 229, 255, 0.5), 0 0 20px rgba(0, 229, 255, 0.2);
+  }
+  .neon-glow-purple {
+    text-shadow: 0 0 10px rgba(189, 0, 255, 0.5), 0 0 20px rgba(189, 0, 255, 0.2);
+  }
+  .glass {
+    background: rgba(15, 15, 15, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+}
